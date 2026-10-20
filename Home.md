@@ -23,12 +23,12 @@
 
 <img width="477" height="913" alt="Screenshot 2026-10-20 154937" src="https://github.com/user-attachments/assets/23931795-fdef-4935-84cc-3964d76468dd" />
 
-**This is the to-do list window where you can add, delete and check-off tasks.
+**This is the to-do list window where you can add, delete and check-off tasks.**
 
 
 <img width="477" height="913" alt="Screenshot 2026-10-20 155109" src="https://github.com/user-attachments/assets/05d493d3-58e1-4faa-8088-1e51de2c5a3a" />
 
-**This is the analysis window where you can see a graph of your mood entries and a personalized comment as per you average mood.
+**This is the analysis window where you can see a graph of your mood entries and a personalized comment as per you average mood.**
 
 
 NOTE: There is no Artificial Intelligence in this app.
